@@ -2,6 +2,8 @@
 
 [Open the interactive gallery](https://mikulgohil.github.io/ai-product-lab/) · [Watch the 25-second walkthrough](https://mikulgohil.github.io/ai-product-lab/walkthrough.mp4)
 
+[Explore the recorded pilot and 96 server tests](https://mikulgohil.github.io/ai-product-lab/#/pilot)
+
 Ten product experiments by Mikul Gohil. Start with **Aftercare**, turn on **Receipt arrives twice**, and approve a simulated refund. Then try **Fire Drill** to see which safeguards survive a warehouse refusal.
 
 | Project | Try it |
